@@ -1,48 +1,42 @@
-# eco-government-digital-twin
+# ECO Government Digital Twin
 
-A deterministic digital-twin runtime with state updates, telemetry snapshots, and invariant checks.
+A dependency-free Node.js service-demand and capacity twin for public services. Model daily workloads, apply active incident impacts, and save "what-if" scenarios to compare projected demand, capacity utilization, and daily backlog.
 
-## Domain
+## Run locally
 
-This repository implements a concrete public administration design around cases and process-step records.
-
-## Architecture
-
-- Domain-specific entity validation
-- Atomic JSON persistence with startup recovery
-- Immutable audit history
-- REST-style HTTP endpoints
-- Dependency-free runtime
-- Focused unit/integration tests
-- GitHub Actions CI
-
-## API
-
-Start with:
+Requires Node.js 20 or later.
 
 ```powershell
 npm ci
+npm run lint
+npm test
+npm run build
 npm start
 ```
 
-- `GET /health`
-- `GET /cases`
-- `POST /cases`
+The API listens on `127.0.0.1:4173` by default. Set `PORT` to change the port and `ECO_DATA_DIR` to choose the JSON persistence directory.
+
+## API
+
+- `GET /health` — liveness and service identity.
+- `GET /services`, `POST /services` — list or add `{ "id", "name", "dailyDemand", "dailyCapacity" }`.
+- `GET /incidents`, `POST /incidents` — list or register `{ "id", "serviceId", "description", "demandDelta", "capacityDelta" }`; deltas may be negative.
+- `POST /incidents/:id/resolve` — stop applying an active incident.
+- `GET /simulation` — current effective demand, capacity, utilization, backlog, and load status by service.
+- `GET /scenarios`, `POST /scenarios` — save projected adjustments and their computed results without changing the baseline.
 
 Example:
 
 ```powershell
-curl.exe -H "Content-Type: application/json" -d "{\"id\":\"demo-1\",\"status\":\"active\"}" http://127.0.0.1:4173/cases
+curl.exe -H "Content-Type: application/json" -d "{\"id\":\"permits\",\"name\":\"Building permits\",\"dailyDemand\":80,\"dailyCapacity\":100}" http://127.0.0.1:4173/services
+curl.exe -H "Content-Type: application/json" -d "{\"id\":\"staffing\",\"serviceId\":\"permits\",\"description\":\"Staff availability reduced\",\"demandDelta\":15,\"capacityDelta\":-25}" http://127.0.0.1:4173/incidents
+curl.exe http://127.0.0.1:4173/simulation
 ```
 
-## Tests
+## Design and operational limits
 
-```powershell
-npm ci
-npm test
-npm run check
-```
+See [Architecture](docs/architecture.md) for calculation rules, persistence, and endpoint contracts. This lightweight planning tool uses explicitly supplied aggregate values; it does not ingest resident records, make eligibility decisions, or replace operational forecasting and incident command systems.
 
-## Scope
+## Documentation site
 
-This is a complete standalone starter with real validation and persistence. It is not a hosted SaaS deployment, and external identity, scaling, and operator integrations are intentionally not included.
+The project guide is published from `docs/` through the repository's Pages workflow.
