@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A public-service demand and capacity digital twin with incident and what-if scenario modeling.">
+  <title>ECO Government Digital Twin</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17243b; background: #f3f6fb; }
+    body { margin: 0; }
+    main { max-width: 860px; margin: 0 auto; padding: 4rem 1.5rem; }
+    header { padding: 2rem; border-radius: 1rem; color: white; background: linear-gradient(120deg, #12355b, #176b87); }
+    h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 6vw, 3.5rem); }
+    header p { max-width: 680px; font-size: 1.15rem; line-height: 1.6; }
+    section { margin-top: 2rem; padding: 1.5rem; border: 1px solid #dce4ef; border-radius: .75rem; background: white; }
+    code { padding: .15rem .35rem; border-radius: .25rem; background: #edf2f8; }
+    a { color: #075985; }
+    li { margin: .55rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Government Digital Twin</h1>
+      <p>Explore how service demand, operational capacity, and incidents interact—then compare a proposed response with the current operating picture.</p>
+    </header>
+    <section>
+      <h2>What it models</h2>
+      <ul>
+        <li>Baseline daily demand and capacity for each public service.</li>
+        <li>Active incidents that change demand or reduce available capacity.</li>
+        <li>Saved scenarios with projected utilization and backlog, separate from live assumptions.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Get started</h2>
+      <p>Run the dependency-free Node.js API locally and add aggregate service data with <code>POST /services</code>. Inspect current conditions at <code>GET /simulation</code>.</p>
+      <p><a href="architecture.md">Read the architecture and API guide</a> · <a href="https://github.com/simoouahbighalinoa/eco-government-digital-twin">View the source on GitHub</a></p>
+    </section>
+    <section>
+      <h2>Scope</h2>
+      <p>This demonstrator uses aggregate operational inputs. It does not process personal data or make decisions about residents, permits, or benefits.</p>
+    </section>
+  </main>
+</body>
+</html>
