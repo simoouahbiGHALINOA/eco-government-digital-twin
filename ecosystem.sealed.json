@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-government-digital-twin",
+  "iv": "mYPDYY9ye6Ta-JJj",
+  "authTag": "i_5ic4Uxz_oqz2J8rv1DFw",
+  "ciphertext": "CmVWKTN_nLYv9DA9ws0x1aSJybnCh9Sucaj775c5w9q6f1mrGzLz1d4r-SEjc5qG3Vf6dVb65IC2xX-Z7ommxrCwhUGZugqRjz_i9AxeZYXEfUl1pI_8devMrJTDm95KbzBDNNs_ml95ISA2Y_d--vezrtl1y5-2KLSpjebiZGNl-e6nDA5poedmHkgTkOT6CaJaplW8ghm4LAjL18tF3uwxbj6tieAr_ir_Zieg0Bu1Z_R2czeYuTGKTEdTWNkQ4ueSfjBQAxB-DuGuMpyZl2HxVUmFBBXxyEIeWaynVEs57-MWbRVFkORzMceIiFn_ZloIN_8yFvnKx3z8huy4dk6XrgApISYccvVZOydBNChoDG8_S6L-CGPjouvte7nCfZj2h7wnScTYemivDy68X3lwdakRyBvvcXtb8JZ2RMmGffcCnWe4_MW83jpYX2vKwz-oaTMo5kzQxkoLUCm5Lop6n6j07dEw8PUPNa8uQ5GUwKwiZY8p5UpMabKtWrZBgxT0OXVgW-1qscAUxOtgUPnOZxIta8pCUfHnOFB9kmaQXVa82fHaRPtGMCl5gU8Bij-TtXsq2YxmZXBspw1FlXW1gdKhoxsdh9tMybvHbXVSLOXku3eApfbax6w2bRhalaVl9f4BZnU9W-I1se1g2LwozXddFPI2iAqxXbK054ylJ416Qu5VEqYcAtW5IrwljlnE5rEdtKUiN7A0d_YcGutZD8oA0-SQrhbn6OUo3LyN37xoRHcodSDobenRCuupwt5sKrRMWw",
+  "encryptedAt": "2026-12-11T07:48:58.160Z"
+}
