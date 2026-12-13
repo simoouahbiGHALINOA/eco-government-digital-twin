@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-government-digital-twin) | [README](https://github.com/simoouahbiGHALINOA/eco-government-digital-twin#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-government-digital-twin/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Government Digital Twin** - Public-service demand and capacity digital twin with active incident impacts and what-if scenario forecasting.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-government-digital-twin/](https://simoouahbighalinoa.github.io/eco-government-digital-twin/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
